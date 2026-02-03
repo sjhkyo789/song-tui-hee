@@ -1,0 +1,21 @@
+-- 테이블 선택
+SELECT * FROM classicmodels.users;
+
+-- 생성
+CREATE TABLE users ( -- 생성하고싶은 테이블 이름
+    user_id INTEGER PRIMARY KEY AUTO_INCREMENT, -- 컬럼1의 제목과 조건 (숫자, 유일, 자동으로 증가하는 숫자)
+    Username TEXT NOT NULL, -- 컬럼2의 제목과 조건 (글자, 비어있지 않음)
+    email TEXT NOT NUL -- 컬럼3의 제목과 조건 (글자, 비어있지 않음)git
+);
+
+-- 추가
+INSERT INTO users (Username, email) -- 위치(유저이름, 이메일)
+VALUES('alice', 'alice@abc.com'), -- 1번 정보값
+           (bruno, bruno@abc.com); -- 2번 정보값
+-- 수정
+UPDATE users       --  수정내용
+SET username='caroline'  -- 조건
+
+-- 삭제
+DELETE FROM users -- 위치
+WHERE user_id=1; -- 조건
